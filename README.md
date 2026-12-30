@@ -1,0 +1,2 @@
+# 8glow-7mb-Spotify-Player-A-lightweight-Spotify-player-for-Windows-macOS-and-Linux.
+Just 7 MB of RAM Overglow is built in Rust and uses its own graphics engineit doesn’t need an embedded browser. Mini player Keep playback controls within reach in a compact window.Sleep timer Set a timer to stop playback automatically.Local filesPlay music stored on your computerDiscord status Share what you’re listening to with friends on Discord 
